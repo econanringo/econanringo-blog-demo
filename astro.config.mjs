@@ -1,4 +1,4 @@
-import node from "@astrojs/node";
+import vercel from "@astrojs/vercel";
 import react from "@astrojs/react";
 import { auditLogPlugin } from "@emdash-cms/plugin-audit-log";
 import { defineConfig } from "astro/config";
@@ -65,9 +65,7 @@ if (!databaseUrl) {
 
 export default defineConfig({
 	output: "server",
-	adapter: node({
-		mode: "standalone",
-	}),
+	adapter: vercel(),
 	image: {
 		layout: "constrained",
 		responsiveStyles: true,

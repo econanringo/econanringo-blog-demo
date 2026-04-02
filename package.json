@@ -11,16 +11,16 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "start": "node ./dist/server/entry.mjs",
+    "start": "astro preview",
     "bootstrap": "emdash init && emdash seed",
     "seed": "emdash seed",
     "typecheck": "astro check"
   },
   "dependencies": {
+    "@astrojs/react": "^5.0.0",
+    "@astrojs/vercel": "^10.0.4",
     "@aws-sdk/client-s3": "^3.787.0",
     "@aws-sdk/s3-request-presigner": "^3.787.0",
-    "@astrojs/node": "^10.0.0",
-    "@astrojs/react": "^5.0.0",
     "@emdash-cms/plugin-audit-log": "^0.1.0",
     "astro": "^6.1.2",
     "better-sqlite3": "^11.10.0",
@@ -31,7 +31,5 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.7"
-  },
-  "peerDependencies": {},
-  "optionalDependencies": {}
+  }
 }
